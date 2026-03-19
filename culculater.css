@@ -1,0 +1,38 @@
+*{box-sizing: border-box; font-family: Arial, sans-serif;}
+body {
+    margin:0;min-height:100vh;display:flex;justify-content:center;align-items:center;background-color:#f0f0f0;
+
+}
+.calx{
+    width:280px;
+    background-color:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    padding:20px 12px 12px;
+}
+.title{
+    color:#f0f0f0;
+    text-align:center;
+    font-size:24px;
+    margin:2px 0 10px;
+}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:10px;
+}
+#result{
+    grid-column: 1/span 4;
+    height:40px;
+    font-size:18px;
+    text-align:right;
+    padding:5px 10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+.btn{
+    height:48px;
+    border:none;
+    border-radius:4px;
+    background:#ccc;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>enter a number</p>
+        <input id="id" type="number" min="100" max= "300" required>
+        <button onclick="myFunction()">ok</button>
+        <p>if the num is less than 100 or greater thsn 300,an error message will be displayed</p>
+        <p id="result"></p>
+        <p>now what uher</p>
+        <script>
+            function myFunction() {
+                var x = document.getElementById("id");
+                if(!x.checkValidity()) {
+                    document.getElementById("result").innerHTML = x.validationMessage;
+                }else {
+                    document.getElementById("result").innerHTML = "ok";
+                }
+            }
+        </script>
+    </body>
+</html>
